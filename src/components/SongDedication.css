@@ -1,0 +1,63 @@
+.song {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fdecef, #f7f2ec);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.song-container {
+    max-width: 720px;
+    text-align: center;
+}
+
+.song-container h1 {
+    font-size: 36px;
+    margin-bottom: 24px;
+    color: #111;
+}
+
+.song-text {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 36px;
+}
+
+/* Embed */
+.song-embed {
+    width: 100%;
+    height: 360px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+    margin-bottom: 30px;
+}
+
+.song-embed iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Dedication */
+.song-dedication {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .song-container h1 {
+        font-size: 28px;
+    }
+
+    .song-embed {
+        height: 240px;
+    }
+
+    .song-text {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,51 @@
+.birthday-2024 {
+    min-height: 100vh;
+    background: #f7f2ec;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.birthday-2024-container {
+    max-width: 720px;
+    text-align: center;
+}
+
+.year {
+    display: inline-block;
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: #8c6f56;
+    margin-bottom: 20px;
+}
+
+.birthday-2024-container h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #111;
+}
+
+.text {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #444;
+    margin-bottom: 18px;
+}
+
+.text.highlight {
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .birthday-2024-container h1 {
+        font-size: 28px;
+    }
+
+    .text {
+        font-size: 16px;
+    }
+}

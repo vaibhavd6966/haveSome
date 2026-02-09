@@ -12,7 +12,7 @@ const MemoriesBento = () => {
             >
                 {/* Card 1 - Image */}
                 <motion.div className="card image tall" whileHover={{ scale: 1.02 }}>
-                    <img src="/bento/us1.jpg" alt="Us Together" />
+                    <img src="/images/memory1.png" alt="Us Together" />
                 </motion.div>
 
                 {/* Card 2 - Romantic */}
@@ -27,7 +27,7 @@ const MemoriesBento = () => {
 
                 {/* Card 3 - Image */}
                 <motion.div className="card image" whileHover={{ scale: 1.02 }}>
-                    <img src="/bento/us2.jpg" alt="Our Memory" />
+                    <img src="/images/memory2.png" alt="Our Memory" />
                 </motion.div>
 
                 {/* Card 4 - Motivational */}
@@ -42,7 +42,7 @@ const MemoriesBento = () => {
 
                 {/* Card 5 - Image */}
                 <motion.div className="card image wide" whileHover={{ scale: 1.02 }}>
-                    <img src="/bento/us3.jpg" alt="Us Smiling" />
+                    <img src="/images/memory3.png" alt="Us Smiling" />
                 </motion.div>
 
                 {/* Card 6 - Flirty */}
@@ -65,7 +65,7 @@ const MemoriesBento = () => {
 
                 {/* Card 8 - Image */}
                 <motion.div className="card image" whileHover={{ scale: 1.02 }}>
-                    <img src="/bento/us4.jpg" alt="Our Love" />
+                    <img src="/images/memory.png" alt="Our Love" />
                 </motion.div>
             </motion.div>
         </section>

@@ -14,7 +14,7 @@ const FirstBirthdayMemory = () => {
                     transition={{ duration: 0.8 }}
                 >
                     <img
-                        src="/memories/first-birthday.jpg"
+                        src="/images/first.png"
                         alt="First Birthday Together"
                     />
                 </motion.div>

@@ -13,7 +13,7 @@ const BirthdayGiftSPL = () => {
                 transition={{ duration: 0.8 }}
             >
                 <div className="gift-image">
-                    <img src="/gift/gift1.jpg" alt="Special Gift 1" />
+                    <img src="/images/firsti.png" alt="Special Gift 1" />
                 </div>
 
                 <div className="gift-text">
@@ -36,7 +36,7 @@ const BirthdayGiftSPL = () => {
                 transition={{ duration: 0.8, delay: 0.3 }}
             >
                 <div className="gift-image">
-                    <img src="/gift/gift2.jpg" alt="Special Gift 2" />
+                    <img src="/images/two.png" alt="Special Gift 2" />
                 </div>
 
                 <div className="gift-text">
@@ -59,7 +59,7 @@ const BirthdayGiftSPL = () => {
                 transition={{ duration: 0.8, delay: 0.6 }}
             >
                 <div className="gift-image">
-                    <img src="/gift/gift3.jpg" alt="Special Gift 3" />
+                    <img src="/images/three.png" alt="Special Gift 3" />
                 </div>
 
                 <div className="gift-text">

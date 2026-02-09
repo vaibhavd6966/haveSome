@@ -48,7 +48,7 @@ const Home = ({ onContinue }) => {
                 >
                     <div className="image-frame">
                         <motion.img
-                            src="../public/images/rose.png"
+                            src="/images/rose.png"
                             alt="Birthday Roses"
                             className="rose-img"
                             animate={{ y: [0, -8, 0] }}

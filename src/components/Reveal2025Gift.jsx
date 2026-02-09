@@ -16,7 +16,7 @@ const Reveal2025Gift = ({ onReveal }) => {
                     animate={{ opacity: 1 }}
                     transition={{ delay: 0.3 }}
                 >
-                    2025
+                    2026
                 </motion.span>
 
                 <motion.h1
